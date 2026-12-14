@@ -1,0 +1,90 @@
+[
+  {
+    "id": "anxiety",
+    "title": "Anxiety",
+    "tagline": "When worry stops being useful and starts running the show",
+    "summary": "Everyone feels anxious sometimes; it is the body's normal alarm system. An anxiety disorder is when that worry or fear is intense, hard to control and lasts for months, getting in the way of studies, work, sleep or relationships. Anxiety disorders are among the most common mental health conditions and respond well to treatment.",
+    "signs": ["Constant worry that is hard to switch off", "Feeling restless, on edge or easily tired", "Trouble concentrating or the mind going blank", "Irritability and muscle tension", "Difficulty falling or staying asleep", "Avoiding places or situations because of fear"],
+    "early_signs": ["Worrying about many things most days for weeks", "Physical symptoms like a racing heart, stomach upset or headaches with no clear cause", "Skipping classes, calls or plans to avoid feeling anxious"],
+    "coping": ["Slow breathing: breathe in for 4 counts, out for 6, for two minutes", "Grounding: name 5 things you see, 4 you can touch, 3 you hear, 2 you smell, 1 you taste", "Set a short daily 'worry time' and park worries outside it", "Cut down on caffeine and keep a regular sleep routine", "Move your body: even a 20-minute walk lowers tension", "Talk to someone you trust about what's worrying you"],
+    "get_help": "Talk to a professional if anxiety lasts more than a few weeks, keeps you from doing things you need to do, or brings on panic attacks. Cognitive behavioural therapy (CBT) is one of the most effective treatments, and a psychiatrist can discuss whether medication may help.",
+    "sources": [{"label": "WHO: Anxiety disorders", "url": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"}, {"label": "NIMH: Anxiety disorders", "url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders"}]
+  },
+  {
+    "id": "depression",
+    "title": "Depression",
+    "tagline": "More than sadness, and it is treatable",
+    "summary": "Depression is a common mental health condition where low mood or loss of interest lasts most of the day, nearly every day, for at least two weeks. It affects how you think, feel, sleep and act. It is not a sign of weakness or something you can simply 'snap out of', and with the right support most people get better.",
+    "signs": ["Feeling sad, empty or hopeless most of the time", "Losing interest in things you used to enjoy", "Changes in sleep or appetite", "Low energy and feeling tired all the time", "Feeling worthless or excessively guilty", "Difficulty concentrating or making decisions"],
+    "early_signs": ["Pulling away from friends and family", "Hobbies and plans start to feel pointless", "Sleeping much more or much less than usual", "Struggling to keep up with classes or work you used to manage"],
+    "coping": ["Keep a simple routine: wake up, eat and sleep at similar times", "Do one small, doable thing each day and notice that you did it", "Get daylight and some movement, even a short walk", "Stay connected: message one person, even briefly", "Be kind to yourself; depression makes everything feel harder than it is", "Avoid alcohol and drugs, which make low mood worse"],
+    "get_help": "Reach out to a professional if low mood lasts two weeks or more or affects daily life. Talking therapies and, for moderate to severe depression, medication prescribed by a doctor are effective. If you have any thoughts of ending your life, call Tele-MANAS on 14416 or 112 right away.",
+    "sources": [{"label": "WHO: Depressive disorder", "url": "https://www.who.int/news-room/fact-sheets/detail/depression"}, {"label": "NIMH: Depression", "url": "https://www.nimh.nih.gov/health/topics/depression"}]
+  },
+  {
+    "id": "stress-burnout",
+    "title": "Stress and burnout",
+    "tagline": "When pressure has gone on too long",
+    "summary": "Stress is a normal response to pressure, such as exams, deadlines or family expectations. Burnout is what can happen when that stress is chronic and isn't managed: you feel exhausted, detached from your work or studies, and less effective. The World Health Organization describes burnout as an occupational phenomenon rather than a medical condition.",
+    "signs": ["Feeling drained and exhausted even after rest", "Feeling cynical or detached from your work or studies", "Getting less done despite working longer", "Headaches, poor sleep or getting ill more often", "Irritability and less patience with others"],
+    "early_signs": ["Dreading the start of each day or week", "Needing caffeine or screens to get through the day and to switch off", "Dropping activities you used to do for fun"],
+    "coping": ["Break big tasks into small steps and plan short breaks", "Protect your sleep; it is the base of everything else", "Say no to one non-essential commitment this week", "Move your body and spend some time outdoors", "Separate work or study time from rest time", "Talk about the pressure with someone you trust"],
+    "get_help": "If stress is affecting your health, sleep or relationships, or you feel stuck, a counsellor or psychologist can help you manage it. Persistent exhaustion and low mood can also overlap with depression, which is worth checking.",
+    "sources": [{"label": "WHO: Burn-out an occupational phenomenon", "url": "https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases"}, {"label": "WHO: Stress", "url": "https://www.who.int/news-room/questions-and-answers/item/stress"}]
+  },
+  {
+    "id": "panic-attacks",
+    "title": "Panic attacks",
+    "tagline": "Frightening, but they pass",
+    "summary": "A panic attack is a sudden wave of intense fear with strong physical symptoms, usually peaking within about 10 minutes. It can feel like a heart attack or losing control, but panic attacks themselves are not dangerous. Panic disorder is when attacks keep happening unexpectedly and you live in fear of the next one.",
+    "signs": ["Pounding or racing heart", "Shortness of breath or a feeling of choking", "Sweating, trembling or shaking", "Chest pain, dizziness or nausea", "Feeling detached or unreal", "Fear of dying or losing control"],
+    "early_signs": ["Avoiding places where an attack happened before", "Constantly checking your body for symptoms", "Worrying a lot about when the next attack will come"],
+    "coping": ["Remind yourself: this is panic, it will pass, I am safe", "Breathe slowly through your nose, making each out-breath longer than the in-breath", "Ground yourself: press your feet into the floor and describe your surroundings", "Don't fight the feelings; let them rise and fall", "Afterwards, rest and drink some water"],
+    "get_help": "See a doctor the first time to rule out physical causes. If attacks keep coming back or you start avoiding things, talking therapy such as CBT works very well for panic disorder.",
+    "sources": [{"label": "NIMH: Panic disorder", "url": "https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms"}]
+  },
+  {
+    "id": "ocd",
+    "title": "OCD (obsessive-compulsive disorder)",
+    "tagline": "Not about being neat",
+    "summary": "OCD involves obsessions, which are unwanted, distressing thoughts, images or urges that keep coming back, and compulsions, which are repeated actions or mental rituals done to reduce the anxiety. The cycle takes up a lot of time and causes real distress. Liking things tidy is not OCD.",
+    "signs": ["Intrusive thoughts about contamination, harm, order or taboo topics", "Repeated washing, checking, counting or arranging", "Needing to do things 'just right' or start again", "Mental rituals like repeating phrases or seeking reassurance", "Spending more than an hour a day on obsessions or compulsions"],
+    "early_signs": ["Rituals that are slowly taking longer each day", "Feeling you must do something to prevent something bad from happening", "Hiding rituals from family or friends"],
+    "coping": ["Remember that a thought is not a wish or an action", "Notice the urge and try delaying the ritual a little longer each time", "Avoid repeatedly asking others for reassurance", "Learn about the OCD cycle; understanding it reduces its power", "Look after sleep and stress, which can make symptoms worse"],
+    "get_help": "OCD rarely improves on its own. A psychologist trained in exposure and response prevention (ERP), a form of CBT, can help a great deal, and a psychiatrist can discuss medication.",
+    "sources": [{"label": "NIMH: Obsessive-compulsive disorder", "url": "https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd"}]
+  },
+  {
+    "id": "adhd",
+    "title": "ADHD",
+    "tagline": "A different way the brain manages attention",
+    "summary": "Attention-deficit/hyperactivity disorder (ADHD) is a neurodevelopmental condition involving ongoing patterns of inattention, hyperactivity or impulsivity that start in childhood and affect daily life. Many people are only recognised as adults. ADHD is not laziness or a lack of intelligence.",
+    "signs": ["Trouble keeping focus, especially on tasks that feel boring", "Losing things, forgetting deadlines or appointments", "Starting many tasks but finishing few", "Restlessness or feeling driven by a motor", "Acting or speaking without thinking, interrupting others", "Intense focus on things that are interesting (hyperfocus)"],
+    "early_signs": ["A long history, since childhood, of being called careless or distracted", "Struggling with organisation despite real effort", "Last-minute rushes on almost every deadline"],
+    "coping": ["Break work into short sprints with timers and breaks", "Write everything down: one calendar and one to-do list", "Keep important items in fixed places", "Reduce distractions: phone in another room while studying", "Use body doubling: work alongside someone else", "Regular exercise and sleep make a noticeable difference"],
+    "get_help": "Only a psychiatrist or clinical psychologist can assess ADHD properly, usually through interviews and questionnaires about your childhood and present life. Treatment can include coaching, therapy and medication.",
+    "sources": [{"label": "NIMH: ADHD", "url": "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd"}]
+  },
+  {
+    "id": "ptsd",
+    "title": "PTSD (post-traumatic stress disorder)",
+    "tagline": "When the mind stays on alert after trauma",
+    "summary": "PTSD can develop after experiencing or witnessing a frightening or life-threatening event, such as an accident, violence or a disaster. It is normal to feel shaken after trauma; PTSD is when the reactions last for more than a month and disrupt life. Effective treatments exist.",
+    "signs": ["Reliving the event through flashbacks or nightmares", "Avoiding reminders, places or people linked to the event", "Feeling constantly on guard or easily startled", "Trouble sleeping and concentrating", "Feeling numb, guilty or detached from others"],
+    "early_signs": ["Upsetting memories that keep coming back weeks after the event", "Going out of your way to avoid anything that reminds you of it", "Sudden anger or jumpiness that wasn't there before"],
+    "coping": ["Remind yourself these are normal reactions to an abnormal event", "Keep a steady daily routine and get enough rest", "Use grounding and slow breathing when memories surface", "Stay connected with people who feel safe", "Avoid using alcohol or drugs to cope"],
+    "get_help": "If symptoms last more than a month, seek a mental health professional. Trauma-focused therapies such as trauma-focused CBT and EMDR are well-established treatments.",
+    "sources": [{"label": "NIMH: Post-traumatic stress disorder", "url": "https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd"}]
+  },
+  {
+    "id": "bipolar",
+    "title": "Bipolar disorder",
+    "tagline": "Mood swings far beyond ordinary ups and downs",
+    "summary": "Bipolar disorder causes extreme shifts in mood, energy and activity levels. People go through episodes of mania or hypomania (very high energy, little need for sleep, racing thoughts) and episodes of depression. With diagnosis and ongoing treatment, people with bipolar disorder can lead full lives.",
+    "signs": ["Periods of unusually high energy or irritability lasting days", "Needing much less sleep without feeling tired", "Racing thoughts and very fast speech", "Risky decisions such as overspending", "Periods of deep depression at other times"],
+    "early_signs": ["Noticeable cycles of very high and very low periods", "Friends or family remarking that you seem 'not yourself'", "Sleep patterns changing sharply before mood changes"],
+    "coping": ["Keep a regular sleep schedule; sleep loss can trigger episodes", "Track mood and sleep daily to spot patterns early", "Avoid alcohol and recreational drugs", "Share your early warning signs with someone you trust"],
+    "get_help": "Bipolar disorder needs assessment and treatment by a psychiatrist. Medication combined with therapy is usually the most effective approach, and early help matters.",
+    "sources": [{"label": "NIMH: Bipolar disorder", "url": "https://www.nimh.nih.gov/health/topics/bipolar-disorder"}, {"label": "WHO: Bipolar disorder", "url": "https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder"}]
+  }
+]

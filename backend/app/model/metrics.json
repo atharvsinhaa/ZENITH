@@ -1,0 +1,84 @@
+{
+  "dataset": "GoEmotions (Demszky et al., 2020), single-mood comments",
+  "train_size": 45027,
+  "test_size": 5040,
+  "accuracy": 0.7113,
+  "macro_f1": 0.6578,
+  "labels": [
+    "distressed",
+    "frustrated",
+    "neutral",
+    "positive"
+  ],
+  "confusion_matrix": [
+    [
+      219,
+      39,
+      73,
+      35
+    ],
+    [
+      38,
+      377,
+      204,
+      53
+    ],
+    [
+      87,
+      225,
+      1588,
+      239
+    ],
+    [
+      43,
+      95,
+      324,
+      1401
+    ]
+  ],
+  "report": {
+    "distressed": {
+      "precision": 0.5658914728682171,
+      "recall": 0.5983606557377049,
+      "f1-score": 0.5816733067729084,
+      "support": 366.0
+    },
+    "frustrated": {
+      "precision": 0.5122282608695652,
+      "recall": 0.5610119047619048,
+      "f1-score": 0.5355113636363636,
+      "support": 672.0
+    },
+    "neutral": {
+      "precision": 0.7254454088624943,
+      "recall": 0.7424029920523609,
+      "f1-score": 0.7338262476894639,
+      "support": 2139.0
+    },
+    "positive": {
+      "precision": 0.8107638888888888,
+      "recall": 0.7520128824476651,
+      "f1-score": 0.7802840434419381,
+      "support": 1863.0
+    },
+    "accuracy": 0.7113095238095238,
+    "macro avg": {
+      "precision": 0.6535822578722913,
+      "recall": 0.663447108749909,
+      "f1-score": 0.6578237403851686,
+      "support": 5040.0
+    },
+    "weighted avg": {
+      "precision": 0.7169671676450379,
+      "recall": 0.7113095238095238,
+      "f1-score": 0.7135078538457569,
+      "support": 5040.0
+    }
+  },
+  "class_balance_test": {
+    "neutral": 2139,
+    "positive": 1863,
+    "frustrated": 672,
+    "distressed": 366
+  }
+}
