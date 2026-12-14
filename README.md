@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/banner.svg" width="100%" alt="ZENITH: AI-powered mental wellbeing, built for India" /></p>
+
 <p align="center">
 <img width="453" height="147" alt="Screenshot 2025-11-24 at 9 44 49 PM" src="https://github.com/user-attachments/assets/94180ba3-84e8-4799-b45e-a300889eb851" />
 </p>
